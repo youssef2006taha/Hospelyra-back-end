@@ -61,9 +61,8 @@ base URL is `http://localhost:3000/api`.
 | --- | --- |
 | `npm run dev` | Run `index.js` using nodemon. |
 | `npm test` | Run the Node.js test runner over `tests/*.test.js`. |
+| `npm start` | Start the production server with `node index.js`. |
 | `npm run check:syntax` | Run `node --check app.js`. This checks the entry point, not every JavaScript file. |
-
-No `start` script is currently defined.
 
 ## 3. Environment variables
 
